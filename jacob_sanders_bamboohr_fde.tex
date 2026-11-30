@@ -127,7 +127,7 @@ production experience in TypeScript, Python, C\#, Go, and C/C++.
         multi-tenant isolation on the data-handling side
   \item \textbf{LLM application delivery:} Ships production multi-stage LLM pipelines
         on the Claude API: structured JSON extraction, semantic search over
-        embeddings, prompt caching, model tiering for cost (88\% run-cost reduction),
+        embeddings, prompt caching, schema validation that drops malformed output,
         backoff retries, and Sentry observability
   \item \textbf{Customer-facing delivery:} Embeds with clients to scope from scratch
         and ship end-to-end in weeks, translating between non-technical stakeholders
@@ -234,7 +234,7 @@ production experience in TypeScript, Python, C\#, Go, and C/C++.
                         engineering (spec/plan/review, repo context files), evaluation
                         harnesses \& backtesting, structured outputs, semantic search
                         (embeddings), guardrails \& output whitelists, prompt caching,
-                        model tiering \& cost optimization \\[3pt]
+                        cost optimization \\[3pt]
   Languages           & TypeScript, Python, C\#, Go, C, C++, Dart, Swift, Kotlin \\[3pt]
   Web / Mobile        & Next.js, React, Flutter (MVVM), TypeScript, Vite, GraphQL, Figma \\[3pt]
   Cloud / Backend     & AWS (Lambda, AppSync, API Gateway, DynamoDB, Cognito, S3,
@@ -258,10 +258,9 @@ production experience in TypeScript, Python, C\#, Go, and C/C++.
 \hfill\textcolor{muted}{\small Python, Claude API, Next.js, Supabase/PostgreSQL}\\
 Serverless pipeline screening top crypto assets. A deterministic
 technical-analysis stage owns the directional call; a Claude stage writes
-rationale under a strict output whitelist that cannot override it; a cheaper
-stage distills news into structured sentiment. Model-tiered for cost (88\%
-run-cost reduction), with a leak-free forward-tracking eval harness scoring
-live calls against realized returns.
+rationale under a strict output whitelist that cannot override it; a
+backtested social-sentiment tilt adjusts conviction. A leak-free
+forward-tracking eval harness scores every live call against realized returns.
 \hfill\textcolor{muted}{\small\href{https://github.com/jsanders5/sentics}{github.com/jsanders5/sentics}}
 
 \vspace{3pt}

@@ -30,11 +30,16 @@ Don't inflate these with buzzwords not backed by the code. Accurate framing:
   *multi-agent pipeline*, not an autonomous tool-using agent: a deterministic
   technical-analysis stage owns the directional call, a Claude Sonnet stage
   writes rationale under a strict output whitelist (can't override the
-  ground-truth classification), and a Claude Haiku stage classifies news into
-  structured sentiment. Has a genuine leak-free forward-tracking eval harness
+  ground-truth classification), and a backtested LunarCrush social-sentiment
+  tilt nudges conviction. Has a genuine leak-free forward-tracking eval harness
   (`eval_calls.py`) — logs every call to an immutable ledger, scores against
-  realized returns with edge/hit-rate/Sharpe/t-stat. Model-tiered for cost
-  (~88% run-cost reduction documented in `docs/COST-OPTIMIZATION-SUMMARY.md`).
+  realized returns with edge/hit-rate/Sharpe/t-stat. The harness showed the
+  directional model had no edge (t ≈ -7 at 7d), so the daily cron was disabled;
+  the 100-day SMA trend filter did hold up out of sample.
+  Do NOT claim "model tiering" or the "88% run-cost reduction": that figure in
+  `docs/COST-OPTIMIZATION-SUMMARY.md` is a planned infra/run-frequency budget
+  cut, not model choice. An earlier Claude Haiku news classifier ("Agent 4")
+  was removed (commit 646c9f6); the live pipeline uses only Sonnet.
   If asked in an interview to "walk through the agent's tool use": be honest
   that it's an orchestrated pipeline, not an autonomous agent — the guardrail
   design is the actual strength to highlight.

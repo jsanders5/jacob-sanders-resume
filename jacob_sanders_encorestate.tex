@@ -270,10 +270,9 @@ conversation state, provider abstraction, graceful degradation.
 \noindent\textbf{Sentics: Multi-Stage Crypto Signal Pipeline}
 \hfill\textcolor{muted}{\small Python, Claude API, Next.js, Supabase/PostgreSQL}\\
 Serverless pipeline screening top crypto assets: a deterministic
-technical-analysis stage sets directional calls and Claude stages write rationale
-under a strict output whitelist and distill news into structured sentiment.
-Model-tiered for cost (88\% run-cost reduction) with a leak-free forward-tracking
-eval harness scoring live calls against realized returns.
+technical-analysis stage sets directional calls and a Claude stage writes rationale
+under a strict output whitelist that cannot override them. A leak-free
+forward-tracking eval harness scores every live call against realized returns.
 \hfill\textcolor{muted}{\small\href{https://github.com/jsanders5/sentics}{github.com/jsanders5/sentics}}
 
 % ============================================================
