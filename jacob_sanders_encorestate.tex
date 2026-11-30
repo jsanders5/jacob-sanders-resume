@@ -222,7 +222,7 @@ process.
                        GraphQL API design, serverless (AWS Lambda), event-driven
                        workflows, webhook/HMAC integrations \\[3pt]
   Databases          & PostgreSQL (Supabase), relational schema \& data modeling,
-                       T-SQL / stored procedures, DynamoDB \\[3pt]
+                       DynamoDB \\[3pt]
   AI-Assisted Dev    & Claude Code, Claude API (Anthropic SDK), RAG / semantic search
                        (Voyage AI embeddings), structured outputs, prompt engineering,
                        LLM evals \\[3pt]
@@ -237,12 +237,13 @@ process.
 
 \noindent\textbf{Shopify Inventory Sync \& Storefront Alert}
 \hfill\textcolor{muted}{\small ASP.NET Core 8, EF Core, T-SQL, xUnit, Claude API}\\
-A statically-typed ASP.NET Core 8 / EF Core Web API that HMAC-verifies real
+Built with Claude Code in a structured spec/plan/review workflow: a statically-typed
+ASP.NET Core 8 / EF Core Web API that HMAC-verifies real
 inventory webhooks and persists updates through a T-SQL stored procedure, paired
 with a storefront badge served over a reverse-proxied endpoint and verified
 end-to-end against a live store. Added grounded product Q\&A (Voyage AI
-embeddings, Claude Haiku RAG) with a live grounded-vs-ungrounded comparison.
-Built with Claude Code in a structured spec/plan/review workflow; xUnit-tested.
+embeddings, Claude Haiku RAG) with a live grounded-vs-ungrounded comparison;
+xUnit-tested.
 \hfill\textcolor{muted}{\small\href{https://github.com/jsanders5/dotnet-shopify-demo}{github.com/jsanders5/dotnet-shopify-demo}}
 
 \vspace{5pt}
